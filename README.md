@@ -46,9 +46,6 @@ Este sitio reemplaza esa fricción: presenta el trabajo, explica las colecciones
 | Formulario de contacto | ![Contact](docs/screenshots/contact.png) |
 | Vista móvil | ![Mobile](docs/screenshots/mobile.png) |
 
-> Las capturas deben tomarse con el proyecto corriendo localmente (`npm run dev`).
-> Ver instrucciones en [PASO 7 — Screenshots](#paso-7--screenshots-pendientes) al final de este README.
-
 ---
 
 ## Estado del proyecto
